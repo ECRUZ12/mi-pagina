@@ -1,0 +1,26 @@
+
+body {
+background-color: #f0f2f5;
+font-family: 'Arial', sans-serif;
+display: flex;
+flex-direction: column;
+align-items: center;
+padding: 50px;
+}
+
+h1 {
+color: coral;
+}
+
+p {
+color: #7f8c8d;
+}
+
+img {
+border: 10px solid white;
+box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+border-radius: 4px; /* Esto le da un toque tipo Polaroid */
+}
+/* Cambio para forzar el commit*/
+
+
